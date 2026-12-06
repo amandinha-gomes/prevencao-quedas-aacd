@@ -56,6 +56,7 @@ Python · pandas · NumPy · scikit-learn · SciPy · Matplotlib · Seaborn · G
 ```
 ├── Projeto_AACD.ipynb   # notebook com as três atividades
 └── README.md
+└── Banner_Projeto_AACD_final # banner final apresentado 
 ```
 
 ## Equipe
